@@ -1,0 +1,7 @@
+print("how do you make a witch itch")
+input()
+print("you take away the w")
+input()
+print("why did the banna go to the docter")
+input()
+print("because it wasnt peeling right")
