@@ -37,4 +37,7 @@ if answer == "climb down":
 else:
     print("you kill the snake now you have a whole week of food to eat")
 input()
-print ("you pack the snake in your bag and the strain ingires you back")
+print ("you pack the snake in your bag and the strain hurts your back")
+print ("you travel for miles and devolope a red rash on your foot")
+print("the soles of your shoes have holes in them")
+
